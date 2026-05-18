@@ -1,0 +1,7 @@
+.env 
+dist/
+.venv/
+__pycache__/
+.DS_Store
+.vscode/
+my_client.py
